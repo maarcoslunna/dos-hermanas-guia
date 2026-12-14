@@ -63,10 +63,6 @@ Las fotografías proceden de Wikimedia Commons, con su autor y su licencia (CC0,
 
 Código bajo licencia MIT. Las fotografías y el escudo conservan su licencia o sus derechos originales.
 
-## Cómo lo construí
-
-Desarrollado con la ayuda de Claude (Anthropic) como asistente de programación y de búsqueda de fuentes. Las decisiones de producto y diseño, y la revisión del contenido, son mías.
-
 ## Autor
 
 **Marco Luna** · [GitHub](https://github.com/maarcoslunna) · [LinkedIn](https://www.linkedin.com/in/marcolunadev)
